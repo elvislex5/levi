@@ -1,0 +1,15 @@
+{% extends 'crm_app/base.html' %}
+
+{% block title %}Supprimer Vente - Mon CRM{% endblock %}
+
+{% block content %}
+<h1>Supprimer la Vente</h1>
+<div class="delete-warning">
+<p>Êtes-vous sûr de vouloir supprimer la vente <strong>{{ vente.produit }}</strong> pour {{ vente.contact }} ?</p>
+</div>
+<form method="post">
+{% csrf_token %}
+<input type="submit" value="Oui, supprimer" class="btn btn-danger">
+<a href="{% url 'contact_detail' vente.contact.pk %}">Annuler</a>
+</form>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends 'crm_app/base.html' %}
+
+{% block title %}Modifier {{ contact.prenom }} {{ contact.nom }} - Mon CRM{% endblock %}
+
+{% block content %}
+<h1>Modifier {{ contact.prenom }} {{ contact.nom }}</h1>
+<form method="post">
+{% csrf_token %}
+{{ form.as_p }}
+<input type="submit" value="Enregistrer les modifications">
+<a href="{% url 'contact_detail' contact.pk %}">Annuler</a>
+</form>
+{% endblock %}

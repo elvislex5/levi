@@ -1,0 +1,221 @@
+{% extends 'crm_app/base.html' %}
+
+{% block title %}Dashboard - Levi CRM{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<div class="mb-6">
+    <h1 class="text-3xl font-bold text-gray-800">Tableau de Bord</h1>
+    <p class="text-gray-600 mt-1">Vue d'ensemble de votre activité CRM</p>
+</div>
+
+<!-- Statistics Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+    <!-- Total Contacts Card -->
+    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500 hover:shadow-lg transition-shadow">
+        <div class="flex items-center justify-between">
+            <div>
+                <p class="text-sm font-medium text-gray-600 uppercase">Total Contacts</p>
+                <p class="text-3xl font-bold text-gray-800 mt-2">{{ total_contacts }}</p>
+            </div>
+            <div class="p-3 bg-blue-100 rounded-full">
+                <i class="fas fa-users text-2xl text-blue-600"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Total Ventes Card -->
+    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-green-500 hover:shadow-lg transition-shadow">
+        <div class="flex items-center justify-between">
+            <div>
+                <p class="text-sm font-medium text-gray-600 uppercase">Total Ventes</p>
+                <p class="text-3xl font-bold text-gray-800 mt-2">{{ total_ventes }}</p>
+            </div>
+            <div class="p-3 bg-green-100 rounded-full">
+                <i class="fas fa-shopping-cart text-2xl text-green-600"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Revenu Total Card -->
+    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-purple-500 hover:shadow-lg transition-shadow">
+        <div class="flex items-center justify-between">
+            <div>
+                <p class="text-sm font-medium text-gray-600 uppercase">Revenu Total</p>
+                <p class="text-3xl font-bold text-gray-800 mt-2">{{ total_revenu|floatformat:0 }} €</p>
+            </div>
+            <div class="p-3 bg-purple-100 rounded-full">
+                <i class="fas fa-euro-sign text-2xl text-purple-600"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ventes En Cours Card -->
+    <div class="bg-white rounded-lg shadow-md p-6 border-l-4 border-yellow-500 hover:shadow-lg transition-shadow">
+        <div class="flex items-center justify-between">
+            <div>
+                <p class="text-sm font-medium text-gray-600 uppercase">En Cours</p>
+                <p class="text-3xl font-bold text-gray-800 mt-2">{{ ventes_en_cours }}</p>
+            </div>
+            <div class="p-3 bg-yellow-100 rounded-full">
+                <i class="fas fa-clock text-2xl text-yellow-600"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Charts Row -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+    <!-- Ventes par Mois -->
+    <div class="bg-white rounded-lg shadow-md p-6">
+        <h2 class="text-xl font-semibold text-gray-800 mb-4">
+            <i class="fas fa-chart-line text-indigo-600 mr-2"></i>
+            Ventes par Mois
+        </h2>
+        <canvas id="ventesParMoisChart"></canvas>
+    </div>
+
+    <!-- Ventes par Statut -->
+    <div class="bg-white rounded-lg shadow-md p-6">
+        <h2 class="text-xl font-semibold text-gray-800 mb-4">
+            <i class="fas fa-chart-pie text-indigo-600 mr-2"></i>
+            Répartition des Ventes
+        </h2>
+        <canvas id="ventesParStatutChart"></canvas>
+    </div>
+</div>
+
+<!-- Recent Activity Row -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+    <!-- Ventes Récentes -->
+    <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center justify-between mb-4">
+            <h2 class="text-xl font-semibold text-gray-800">
+                <i class="fas fa-history text-indigo-600 mr-2"></i>
+                Ventes Récentes
+            </h2>
+            <a href="{% url 'vente_list' %}" class="text-indigo-600 hover:text-indigo-800 text-sm font-medium">
+                Voir tout <i class="fas fa-arrow-right ml-1"></i>
+            </a>
+        </div>
+        <div class="space-y-3">
+            {% for vente in ventes_recentes %}
+            <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
+                <div class="flex-1">
+                    <p class="font-medium text-gray-800">{{ vente.produit }}</p>
+                    <p class="text-sm text-gray-600">{{ vente.contact }}</p>
+                </div>
+                <div class="text-right">
+                    <p class="font-semibold text-gray-800">{{ vente.montant }} €</p>
+                    <span class="inline-block px-2 py-1 text-xs rounded-full
+                        {% if vente.statut == 'gagné' %}bg-green-100 text-green-800
+                        {% elif vente.statut == 'perdu' %}bg-red-100 text-red-800
+                        {% else %}bg-yellow-100 text-yellow-800{% endif %}">
+                        {{ vente.get_statut_display }}
+                    </span>
+                </div>
+            </div>
+            {% empty %}
+            <p class="text-gray-500 text-center py-4">Aucune vente récente</p>
+            {% endfor %}
+        </div>
+    </div>
+
+    <!-- Contacts Récents -->
+    <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex items-center justify-between mb-4">
+            <h2 class="text-xl font-semibold text-gray-800">
+                <i class="fas fa-user-plus text-indigo-600 mr-2"></i>
+                Contacts Récents
+            </h2>
+            <a href="{% url 'contact_list' %}" class="text-indigo-600 hover:text-indigo-800 text-sm font-medium">
+                Voir tout <i class="fas fa-arrow-right ml-1"></i>
+            </a>
+        </div>
+        <div class="space-y-3">
+            {% for contact in contacts_recents %}
+            <a href="{% url 'contact_detail' contact.pk %}" class="flex items-center p-3 bg-gray-50 rounded-lg hover:bg-indigo-50 transition-colors">
+                <div class="flex-shrink-0 w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center">
+                    <i class="fas fa-user text-indigo-600"></i>
+                </div>
+                <div class="ml-3 flex-1">
+                    <p class="font-medium text-gray-800">{{ contact.prenom }} {{ contact.nom }}</p>
+                    <p class="text-sm text-gray-600">{{ contact.entreprise|default:"—" }}</p>
+                </div>
+                <div class="text-sm text-gray-500">
+                    <i class="fas fa-envelope mr-1"></i>
+                    {% if contact.email %}{{ contact.email }}{% else %}—{% endif %}
+                </div>
+            </a>
+            {% empty %}
+            <p class="text-gray-500 text-center py-4">Aucun contact récent</p>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<!-- Chart.js Scripts -->
+<script>
+    // Ventes par Mois Chart
+    const ctxMois = document.getElementById('ventesParMoisChart').getContext('2d');
+    new Chart(ctxMois, {
+        type: 'line',
+        data: {
+            labels: {{ mois_labels|safe }},
+            datasets: [{
+                label: 'Nombre de Ventes',
+                data: {{ ventes_par_mois|safe }},
+                borderColor: 'rgb(99, 102, 241)',
+                backgroundColor: 'rgba(99, 102, 241, 0.1)',
+                tension: 0.4,
+                fill: true
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: true,
+            plugins: {
+                legend: {
+                    display: false
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        stepSize: 1
+                    }
+                }
+            }
+        }
+    });
+
+    // Ventes par Statut Chart
+    const ctxStatut = document.getElementById('ventesParStatutChart').getContext('2d');
+    new Chart(ctxStatut, {
+        type: 'doughnut',
+        data: {
+            labels: ['En Cours', 'Gagné', 'Perdu'],
+            datasets: [{
+                data: {{ statut_data|safe }},
+                backgroundColor: [
+                    'rgb(234, 179, 8)',
+                    'rgb(34, 197, 94)',
+                    'rgb(239, 68, 68)'
+                ],
+                borderWidth: 2,
+                borderColor: '#fff'
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: true,
+            plugins: {
+                legend: {
+                    position: 'bottom'
+                }
+            }
+        }
+    });
+</script>
+{% endblock %}

@@ -1,0 +1,1424 @@
+[DEBUG] [LSP MANAGER] initializeLspServerManager() called
+[DEBUG] [LSP MANAGER] Created manager instance, state=pending
+[DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+[DEBUG] [LSP SERVER MANAGER] initialize() called
+[DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+[DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+[DEBUG] Total LSP servers loaded: 0
+[DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+[DEBUG] LSP manager initialized with 0 servers
+[DEBUG] LSP server manager initialized successfully
+[DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+[DEBUG] Loading skills from directories: managed=/etc/claude-code/.claude/skills, user=/teamspace/studios/this_studio/.claude/skills, project=/teamspace/studios/this_studio/.claude/skills
+[DEBUG] >>>>> getPluginSkills CALLED <<<<<
+[DEBUG] getPluginSkills: Processing 0 enabled plugins
+[DEBUG] Total plugin skills loaded: 0
+[DEBUG] Total plugin commands loaded: 0
+[DEBUG] Registered 0 hooks from 0 plugins
+[DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+[DEBUG] getSkillsIfEnabled returning: 0 skill dir commands, 0 plugin skills
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526590983
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 36791 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526590983 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526590991
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 36843 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526590991 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Creating shell snapshot for zsh (zsh)
+[DEBUG] Looking for shell config file: /teamspace/studios/this_studio/.zshrc
+[DEBUG] Snapshots directory: /teamspace/studios/this_studio/.claude/shell-snapshots
+[DEBUG] Creating snapshot at: /teamspace/studios/this_studio/.claude/shell-snapshots/snapshot-zsh-1762526591007-ndpi2k.sh
+[DEBUG] Shell binary exists: false
+[DEBUG] Execution timeout: 10000ms
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762526591011
+[DEBUG] Temp file written successfully, size: 2 bytes
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762526591011 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Total plugin agents loaded: 0
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526591109
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 36843 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526591109 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Shell snapshot created successfully (176785 bytes)
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526606447
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 36867 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526606447 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526606454
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 36867 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526606454 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] BigQuery metrics exporter flush complete
+[DEBUG] Telemetry flushed successfully
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526660043
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 36867 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526660043 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526660050
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 36867 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526660050 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526660154
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37143 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526660154 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526660245
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37262 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526660245 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526660480
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37323 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526660480 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Skipping Notification hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526672327
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37364 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526672327 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526672337
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37435 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526672337 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674755
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37466 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674755 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674772
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37486 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674772 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Skipping SessionStart:startup hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674849
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37591 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674849 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674859
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37767 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674859 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674865
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37767 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674865 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674876
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37662 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674876 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674883
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 37698 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674883 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674889
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 38153 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526674889 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] performStartupChecks called
+[DEBUG] Trust not accepted for current directory - skipping plugin installations
+[DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526676577
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 38197 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526676577 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+[DEBUG] Stream started - received first chunk
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526680358
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 38254 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526680358 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Skipping SubagentStop hook execution - workspace trust not accepted
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Metadata string for init:
+[DEBUG] <command-message>init is analyzing your codebase…</command-message>
+<command-name>/init</command-name>
+[DEBUG] command-message tags in metadata: 1
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] processPromptSlashCommand creating 3 messages for init
+[DEBUG] Message 1: <command-message>init is analyzing your codebase…</command-message>
+<command-name>/init</command-name>
+[DEBUG] Message 2 [META]: [{"type":"text","text":"Please analyze this codebase and create a CLAUDE.md file, which will be given to future instances of Claude Code to operate in this repository.\n\nWhat to add:\n1. Commands tha
+[DEBUG] Message 3: [ATTACHMENT]
+[DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+[DEBUG] FileHistory: Added snapshot for 052e89f1-4912-4832-8087-f890db55b74f, tracking 0 files
+[DEBUG] Rendering user message with 1 content blocks
+[DEBUG] Block 0: <command-message>init is analyzing your codebase…</command-message>
+<command-name>/init</command-nam...
+[DEBUG] UserCommandMessage rendering: "init is analyzing your codebase…" (args: "none")
+[DEBUG] isSkillFormat: false, prefix: "/"
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: Bash
+[DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Bash
+[DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Glob
+[DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Glob
+[DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Glob
+[DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] No hook environment files found
+[DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: Bash
+[DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Glob
+[DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Glob
+[DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: Bash
+[DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Bash
+[DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Glob
+[DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Glob
+[DEBUG] Skipping PreToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Glob hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Bash
+[DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "python manage.py:*"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+[DEBUG] Skipping Notification hook execution - workspace trust not accepted
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: Write
+[DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Skipping Notification hook execution - workspace trust not accepted
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/CLAUDE.md
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=/home/zeus/.local/share/claude/versions/2.0.35)
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/CLAUDE.md.tmp.150151.1762526780928
+[DEBUG] Temp file written successfully, size: 3892 bytes
+[DEBUG] Renaming /teamspace/studios/this_studio/CLAUDE.md.tmp.150151.1762526780928 to /teamspace/studios/this_studio/CLAUDE.md
+[DEBUG] File /teamspace/studios/this_studio/CLAUDE.md written atomically
+[DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Stream started - received first chunk
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526788218
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 38303 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526788218 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Skipping Stop hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526788240
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 38341 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762526788240 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Metrics opt-out API response: enabled=true
+[DEBUG] BigQuery metrics exported successfully
+[DEBUG] API Response: {
+  "accepted_count": 16,
+  "rejected_count": 0
+}
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skipping UserPromptSubmit hook execution - workspace trust not accepted
+[DEBUG] FileHistory: Making snapshot for message e854e875-3f57-436a-89aa-b7327ef26572
+[DEBUG] FileHistory: Added snapshot for e854e875-3f57-436a-89aa-b7327ef26572, tracking 1 files
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Bash
+[DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "python manage.py:*"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+[DEBUG] Skipping Notification hook execution - workspace trust not accepted
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: TodoWrite
+[DEBUG] Skipping PreToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762526966818
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1542 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762526966818 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Skipping PostToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: TodoWrite
+[DEBUG] Skipping PreToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762526978011
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1546 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762526978011 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Skipping PostToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Skipping Notification hook execution - workspace trust not accepted
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/admin.py
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/admin.py.tmp.150151.1762526989307
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 580 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/admin.py.tmp.150151.1762526989307 to /teamspace/studios/this_studio/levi/crm_app/admin.py
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/admin.py written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: TodoWrite
+[DEBUG] Skipping PreToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527003243
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1548 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527003243 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Skipping PostToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Skipping Notification hook execution - workspace trust not accepted
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/views.py
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/views.py.tmp.150151.1762527025012
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1520 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/views.py.tmp.150151.1762527025012 to /teamspace/studios/this_studio/levi/crm_app/views.py
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/views.py written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: TodoWrite
+[DEBUG] Skipping PreToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527046885
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1550 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527046885 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Skipping PostToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Write
+[DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_detail.html
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_detail.html.tmp.150151.1762527049485
+[DEBUG] Temp file written successfully, size: 1337 bytes
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_detail.html.tmp.150151.1762527049485 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_detail.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_detail.html written atomically
+[DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Write
+[DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Skipping Notification hook execution - workspace trust not accepted
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_contact.html
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_contact.html.tmp.150151.1762527061428
+[DEBUG] Temp file written successfully, size: 469 bytes
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_contact.html.tmp.150151.1762527061428 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_contact.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_contact.html written atomically
+[DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Write
+[DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_contact.html
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_contact.html.tmp.150151.1762527064429
+[DEBUG] Temp file written successfully, size: 595 bytes
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_contact.html.tmp.150151.1762527064429 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_contact.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_contact.html written atomically
+[DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_list.html
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_list.html.tmp.150151.1762527067422
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 815 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_list.html.tmp.150151.1762527067422 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_list.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_list.html written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: TodoWrite
+[DEBUG] Skipping PreToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527078071
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1552 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527078071 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Skipping PostToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/forms.py
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/forms.py.tmp.150151.1762527079946
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 452 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/forms.py.tmp.150151.1762527079946 to /teamspace/studios/this_studio/levi/crm_app/forms.py
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/forms.py written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: TodoWrite
+[DEBUG] Skipping PreToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527096095
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1554 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527096095 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Skipping PostToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/views.py.tmp.150151.1762527099937
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1531 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/views.py.tmp.150151.1762527099937 to /teamspace/studios/this_studio/levi/crm_app/views.py
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/views.py written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/views.py.tmp.150151.1762527105425
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 2871 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/views.py.tmp.150151.1762527105425 to /teamspace/studios/this_studio/levi/crm_app/views.py
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/views.py written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: TodoWrite
+[DEBUG] Skipping PreToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527131216
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1556 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527131216 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Skipping PostToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Write
+[DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/vente_list.html
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/vente_list.html.tmp.150151.1762527133639
+[DEBUG] Temp file written successfully, size: 999 bytes
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/vente_list.html.tmp.150151.1762527133639 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/vente_list.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/vente_list.html written atomically
+[DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Write
+[DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_vente.html
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_vente.html.tmp.150151.1762527136454
+[DEBUG] Temp file written successfully, size: 385 bytes
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_vente.html.tmp.150151.1762527136454 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_vente.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_vente.html written atomically
+[DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Write
+[DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Skipping Notification hook execution - workspace trust not accepted
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_vente.html
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_vente.html.tmp.150151.1762527146536
+[DEBUG] Temp file written successfully, size: 410 bytes
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_vente.html.tmp.150151.1762527146536 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_vente.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_vente.html written atomically
+[DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Write
+[DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_vente.html
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_vente.html.tmp.150151.1762527149677
+[DEBUG] Temp file written successfully, size: 496 bytes
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_vente.html.tmp.150151.1762527149677 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_vente.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_vente.html written atomically
+[DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: TodoWrite
+[DEBUG] Skipping PreToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527163613
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1560 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527163613 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Skipping PostToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/urls.py
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/urls.py.tmp.150151.1762527165602
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 745 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/urls.py.tmp.150151.1762527165602 to /teamspace/studios/this_studio/levi/crm_app/urls.py
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/urls.py written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: TodoWrite
+[DEBUG] Skipping PreToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527189186
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1562 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527189186 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Skipping PostToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Bash
+[DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] BigQuery metrics exported successfully
+[DEBUG] API Response: {
+  "accepted_count": 17,
+  "rejected_count": 0
+}
+[DEBUG] Stream started - received first chunk
+[DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "mkdir:*"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Write
+[DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/static/crm_app/css/style.css
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/static/crm_app/css/style.css.tmp.150151.1762527198603
+[DEBUG] Temp file written successfully, size: 3141 bytes
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/static/crm_app/css/style.css.tmp.150151.1762527198603 to /teamspace/studios/this_studio/levi/crm_app/static/crm_app/css/style.css
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/static/crm_app/css/style.css written atomically
+[DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: Write
+[DEBUG] Skipping PreToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Write: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/base.html
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/base.html.tmp.150151.1762527206819
+[DEBUG] Temp file written successfully, size: 627 bytes
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/base.html.tmp.150151.1762527206819 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/base.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/base.html written atomically
+[DEBUG] Skipping PostToolUse:Write hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Skipping Notification hook execution - workspace trust not accepted
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_list.html.tmp.150151.1762527286920
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 855 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_list.html.tmp.150151.1762527286920 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_list.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_list.html written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_detail.html.tmp.150151.1762527292027
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1319 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_detail.html.tmp.150151.1762527292027 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_detail.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/contact_detail.html written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_contact.html.tmp.150151.1762527294848
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 399 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_contact.html.tmp.150151.1762527294848 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_contact.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_contact.html written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_contact.html.tmp.150151.1762527297501
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 584 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_contact.html.tmp.150151.1762527297501 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_contact.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_contact.html written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: Read
+[DEBUG] Skipping PreToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] Skipping PostToolUse:Read hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_contact.html
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_contact.html.tmp.150151.1762527345181
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 321 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_contact.html.tmp.150151.1762527345181 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_contact.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_contact.html written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/vente_list.html.tmp.150151.1762527348221
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 807 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/vente_list.html.tmp.150151.1762527348221 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/vente_list.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/vente_list.html written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_vente.html.tmp.150151.1762527351195
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 317 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_vente.html.tmp.150151.1762527351195 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_vente.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/add_vente.html written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_vente.html.tmp.150151.1762527354147
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 342 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_vente.html.tmp.150151.1762527354147 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_vente.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/edit_vente.html written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_vente.html.tmp.150151.1762527357053
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 487 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_vente.html.tmp.150151.1762527357053 to /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_vente.html
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/templates/crm_app/delete_vente.html written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: TodoWrite
+[DEBUG] Skipping PreToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527382647
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 1564 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527382647 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Skipping PostToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Edit
+[DEBUG] Skipping PreToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] Permission suggestions for Edit: [
+  {
+    "type": "setMode",
+    "mode": "acceptEdits",
+    "destination": "session"
+  }
+]
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] FileHistory: Tracked file modification for /teamspace/studios/this_studio/levi/crm_app/tests.py
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/levi/crm_app/tests.py.tmp.150151.1762527383784
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 4912 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/levi/crm_app/tests.py.tmp.150151.1762527383784 to /teamspace/studios/this_studio/levi/crm_app/tests.py
+[DEBUG] File /teamspace/studios/this_studio/levi/crm_app/tests.py written atomically
+[DEBUG] Skipping PostToolUse:Edit hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Stream started - received first chunk
+[DEBUG] executePreToolHooks called for tool: TodoWrite
+[DEBUG] Skipping PreToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527395074
+[DEBUG] Preserving file permissions: 100644
+[DEBUG] Temp file written successfully, size: 2 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json.tmp.150151.1762527395074 to /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json
+[DEBUG] File /teamspace/studios/this_studio/.claude/todos/4629a075-2b12-4dce-857e-1d80deb5f59c-agent-4629a075-2b12-4dce-857e-1d80deb5f59c.json written atomically
+[DEBUG] Skipping PostToolUse:TodoWrite hook execution - workspace trust not accepted
+[DEBUG] executePreToolHooks called for tool: Bash
+[DEBUG] Skipping PreToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] Stream started - received first chunk
+[DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "python manage.py test:*"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+[DEBUG] AutoUpdaterWrapper: Installation type: native
+[DEBUG] Checking for native installer update to version 2.0.35
+[DEBUG] Version 2.0.35 already installed, updating symlink
+[DEBUG] Successfully updated to version 2.0.35
+[DEBUG] Skipping PostToolUse:Bash hook execution - workspace trust not accepted
+[DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+[DEBUG] LSP Diagnostics: Checking registry - 0 pending
+[DEBUG] LSP Diagnostics: Returning 0 diagnostic set(s) for delivery
+[DEBUG] Hooks: getAsyncHookResponseAttachments called
+[DEBUG] Hooks: checkForNewResponses called
+[DEBUG] Hooks: Found 0 total hooks in registry
+[DEBUG] Hooks: checkForNewResponses returning 0 responses
+[DEBUG] Skills and commands included in Skill tool:
+[DEBUG] Slash commands included in SlashCommand tool:
+[DEBUG] Stream started - received first chunk
+[DEBUG] Stream started - received first chunk
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762527412211
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 38366 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762527412211 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] Skipping Stop hook execution - workspace trust not accepted
+[DEBUG] Writing to temp file: /teamspace/studios/this_studio/.claude.json.tmp.150151.1762527412244
+[DEBUG] Preserving file permissions: 100600
+[DEBUG] Temp file written successfully, size: 38394 bytes
+[DEBUG] Applied original permissions to temp file
+[DEBUG] Renaming /teamspace/studios/this_studio/.claude.json.tmp.150151.1762527412244 to /teamspace/studios/this_studio/.claude.json
+[DEBUG] File /teamspace/studios/this_studio/.claude.json written atomically
+[DEBUG] BigQuery metrics exported successfully
+[DEBUG] API Response: {
+  "accepted_count": 17,
+  "rejected_count": 0
+}

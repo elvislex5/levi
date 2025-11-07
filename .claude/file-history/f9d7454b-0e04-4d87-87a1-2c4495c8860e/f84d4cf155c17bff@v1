@@ -1,0 +1,46 @@
+{% extends 'crm_app/base.html' %}
+
+{% block title %}{{ contact.prenom }} {{ contact.nom }} - Mon CRM{% endblock %}
+
+{% block content %}
+<h1>{{ contact.prenom }} {{ contact.nom }}</h1>
+
+<div class="contact-card">
+<p><strong>Email:</strong> {{ contact.email|default:"Non renseigné" }}</p>
+<p><strong>Téléphone:</strong> {{ contact.telephone|default:"Non renseigné" }}</p>
+<p><strong>Entreprise:</strong> {{ contact.entreprise|default:"Non renseignée" }}</p>
+<div class="action-links">
+<a href="{% url 'edit_contact' contact.pk %}">Modifier</a> |
+<a href="{% url 'delete_contact' contact.pk %}">Supprimer</a>
+</div>
+</div>
+
+<h2>Ventes associées</h2>
+{% if ventes %}
+<table>
+<thead>
+<tr>
+<th>Produit</th>
+<th>Montant</th>
+<th>Date</th>
+<th>Statut</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody>
+{% for vente in ventes %}
+<tr>
+<td>{{ vente.produit }}</td>
+<td>{{ vente.montant }} €</td>
+<td>{{ vente.date_vente }}</td>
+<td>{{ vente.get_statut_display }}</td>
+<td><a href="{% url 'edit_vente' vente.pk %}">Modifier</a> | <a href="{% url 'delete_vente' vente.pk %}">Supprimer</a></td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% else %}
+<p class="empty-message">Aucune vente enregistrée pour ce contact.</p>
+{% endif %}
+<p><a href="{% url 'add_vente' %}?contact={{ contact.pk }}" class="btn">Ajouter une vente</a></p>
+{% endblock %}

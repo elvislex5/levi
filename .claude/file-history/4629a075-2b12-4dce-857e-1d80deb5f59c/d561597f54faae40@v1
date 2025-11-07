@@ -1,0 +1,20 @@
+from django.shortcuts import render, redirect
+from django.http import HttpResponse
+from .models import Contact, Vente
+from .forms import ContactForm # on va créer ce formulaire après
+
+def contact_list(request):
+    contacts = Contact.objects.all()
+    return render(request, 'crm_app/contact_list.html', {'contacts': contacts})
+
+def add_contact(request):
+    if request.method == 'POST':
+        form = ContactForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect('contact_list')
+    else:
+        form = ContactForm()
+    return render(request, 'crm_app/add_contact.html', {'form': form})
+
+# on pourrait ajouter des vues pour les ventes, l'édition, la suppression, etc.

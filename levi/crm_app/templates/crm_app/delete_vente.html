@@ -1,0 +1,93 @@
+{% extends 'crm_app/base.html' %}
+
+{% block title %}Supprimer Vente - Levi CRM{% endblock %}
+
+{% block content %}
+<div class="max-w-2xl mx-auto">
+    <!-- Warning Header -->
+    <div class="mb-6 text-center">
+        <div class="inline-block p-4 bg-red-100 rounded-full mb-4">
+            <i class="fas fa-exclamation-triangle text-red-600 text-4xl"></i>
+        </div>
+        <h1 class="text-3xl font-bold text-gray-800">Supprimer la Vente</h1>
+        <p class="text-gray-600 mt-2">Cette action est irréversible</p>
+    </div>
+
+    <!-- Warning Card -->
+    <div class="bg-white rounded-lg shadow-md p-8 border-l-4 border-red-500">
+        <div class="mb-6">
+            <h2 class="text-xl font-semibold text-gray-800 mb-4">
+                Êtes-vous sûr de vouloir supprimer cette vente ?
+            </h2>
+
+            <!-- Vente Info -->
+            <div class="bg-gray-50 rounded-lg p-4 mb-4">
+                <div class="space-y-3">
+                    <div class="flex items-center">
+                        <i class="fas fa-box text-gray-600 w-6"></i>
+                        <span class="font-semibold text-gray-700 ml-2">Produit:</span>
+                        <span class="text-gray-900 ml-2">{{ vente.produit }}</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-user text-gray-600 w-6"></i>
+                        <span class="font-semibold text-gray-700 ml-2">Contact:</span>
+                        <span class="text-gray-900 ml-2">{{ vente.contact }}</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-euro-sign text-gray-600 w-6"></i>
+                        <span class="font-semibold text-gray-700 ml-2">Montant:</span>
+                        <span class="text-gray-900 ml-2 font-bold">{{ vente.montant }} €</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar text-gray-600 w-6"></i>
+                        <span class="font-semibold text-gray-700 ml-2">Date:</span>
+                        <span class="text-gray-900 ml-2">{{ vente.date_vente|date:"d/m/Y" }}</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-info-circle text-gray-600 w-6"></i>
+                        <span class="font-semibold text-gray-700 ml-2">Statut:</span>
+                        <span class="ml-2 px-2 py-1 text-xs rounded-full
+                            {% if vente.statut == 'gagné' %}bg-green-100 text-green-800
+                            {% elif vente.statut == 'perdu' %}bg-red-100 text-red-800
+                            {% else %}bg-yellow-100 text-yellow-800{% endif %}">
+                            {{ vente.get_statut_display }}
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Warning Messages -->
+            <div class="space-y-3">
+                <div class="flex items-start p-3 bg-red-50 rounded-lg">
+                    <i class="fas fa-times-circle text-red-600 mt-1 mr-3"></i>
+                    <div>
+                        <p class="font-medium text-red-800">Suppression définitive</p>
+                        <p class="text-sm text-red-700">Cette vente sera définitivement supprimée de votre CRM</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start p-3 bg-yellow-50 rounded-lg">
+                    <i class="fas fa-exclamation-triangle text-yellow-600 mt-1 mr-3"></i>
+                    <div>
+                        <p class="font-medium text-yellow-800">Action irréversible</p>
+                        <p class="text-sm text-yellow-700">Cette action ne peut pas être annulée. Les données seront perdues définitivement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <form method="post" class="mt-6">
+            {% csrf_token %}
+            <div class="flex items-center justify-end space-x-4 pt-4 border-t">
+                <a href="{% url 'contact_detail' vente.contact.pk %}" class="px-6 py-2 border border-gray-300 rounded-lg text-gray-700 hover:bg-gray-50 transition-colors">
+                    <i class="fas fa-arrow-left mr-2"></i>Annuler
+                </a>
+                <button type="submit" class="bg-red-600 hover:bg-red-700 text-white px-6 py-2 rounded-lg transition-colors font-semibold">
+                    <i class="fas fa-trash mr-2"></i>Oui, Supprimer Définitivement
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

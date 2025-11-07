@@ -1,0 +1,13 @@
+{% extends 'crm_app/base.html' %}
+
+{% block title %}Ajouter une Vente - Mon CRM{% endblock %}
+
+{% block content %}
+<h1>Ajouter une Nouvelle Vente</h1>
+<form method="post">
+{% csrf_token %}
+{{ form.as_p }}
+<input type="submit" value="Ajouter Vente">
+<a href="{% url 'vente_list' %}">Annuler</a>
+</form>
+{% endblock %}

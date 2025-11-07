@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mon CRM - Contacts</title>
+</head>
+<body>
+<h1>Mes Contacts</h1>
+<a href="{% url 'add_contact' %}">Ajouter un nouveau contact</a>
+<hr>
+{% for contact in contacts %}
+<div>
+<h2>{{ contact.prenom }} {{ contact.nom }}</h2>
+<p>Email: {{ contact.email }}</p>
+<p>Téléphone: {{ contact.telephone }}</p>
+<p>Entreprise: {{ contact.entreprise }}</p>
+<!-- Ajouter des liens pour voir les ventes, éditer, supprimer... -->
+</div>
+<hr>
+{% empty %}
+<p>aucun contact enregistré.</p>
+{% endfor %}
+</body>
+</html>

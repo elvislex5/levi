@@ -1,0 +1,194 @@
+{% extends 'crm_app/base.html' %}
+
+{% block title %}{{ contact.prenom }} {{ contact.nom }} - Levi CRM{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<div class="mb-6">
+    <div class="flex justify-between items-center">
+        <div class="flex items-center">
+            <div class="w-16 h-16 bg-gradient-to-br from-indigo-500 to-indigo-700 rounded-full flex items-center justify-center text-white text-2xl font-bold mr-4">
+                {{ contact.prenom.0 }}{{ contact.nom.0 }}
+            </div>
+            <div>
+                <h1 class="text-3xl font-bold text-gray-800">{{ contact.prenom }} {{ contact.nom }}</h1>
+                <p class="text-gray-600 mt-1">
+                    {% if contact.entreprise %}
+                        <i class="fas fa-building mr-2"></i>{{ contact.entreprise }}
+                    {% else %}
+                        Informations du contact
+                    {% endif %}
+                </p>
+            </div>
+        </div>
+        <div class="flex space-x-3">
+            <a href="{% url 'edit_contact' contact.pk %}" class="bg-yellow-500 hover:bg-yellow-600 text-white px-4 py-2 rounded-lg transition-colors">
+                <i class="fas fa-edit mr-2"></i>Modifier
+            </a>
+            <a href="{% url 'delete_contact' contact.pk %}" class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg transition-colors">
+                <i class="fas fa-trash mr-2"></i>Supprimer
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Contact Info Card -->
+<div class="bg-white rounded-lg shadow-md p-6 mb-6">
+    <h2 class="text-xl font-semibold text-gray-800 mb-4">
+        <i class="fas fa-info-circle text-indigo-600 mr-2"></i>
+        Informations de Contact
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="flex items-center">
+            <div class="flex-shrink-0 w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
+                <i class="fas fa-envelope text-blue-600 text-xl"></i>
+            </div>
+            <div class="ml-4">
+                <p class="text-sm text-gray-500">Email</p>
+                <p class="font-medium text-gray-800">
+                    {% if contact.email %}
+                        <a href="mailto:{{ contact.email }}" class="hover:text-indigo-600">{{ contact.email }}</a>
+                    {% else %}
+                        <span class="text-gray-400">Non renseigné</span>
+                    {% endif %}
+                </p>
+            </div>
+        </div>
+
+        <div class="flex items-center">
+            <div class="flex-shrink-0 w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                <i class="fas fa-phone text-green-600 text-xl"></i>
+            </div>
+            <div class="ml-4">
+                <p class="text-sm text-gray-500">Téléphone</p>
+                <p class="font-medium text-gray-800">
+                    {% if contact.telephone %}
+                        <a href="tel:{{ contact.telephone }}" class="hover:text-indigo-600">{{ contact.telephone }}</a>
+                    {% else %}
+                        <span class="text-gray-400">Non renseigné</span>
+                    {% endif %}
+                </p>
+            </div>
+        </div>
+
+        <div class="flex items-center">
+            <div class="flex-shrink-0 w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                <i class="fas fa-building text-purple-600 text-xl"></i>
+            </div>
+            <div class="ml-4">
+                <p class="text-sm text-gray-500">Entreprise</p>
+                <p class="font-medium text-gray-800">
+                    {% if contact.entreprise %}
+                        {{ contact.entreprise }}
+                    {% else %}
+                        <span class="text-gray-400">Non renseignée</span>
+                    {% endif %}
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Ventes Section -->
+<div class="bg-white rounded-lg shadow-md p-6">
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-xl font-semibold text-gray-800">
+            <i class="fas fa-shopping-cart text-indigo-600 mr-2"></i>
+            Ventes Associées
+        </h2>
+        <a href="{% url 'add_vente' %}?contact={{ contact.pk }}" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg transition-colors">
+            <i class="fas fa-plus mr-2"></i>Nouvelle Vente
+        </a>
+    </div>
+
+    {% if ventes %}
+        <div class="overflow-x-auto">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-gray-50">
+                    <tr>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Produit</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Montant</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Date</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Statut</th>
+                        <th class="px-6 py-3 text-right text-xs font-medium text-gray-500 uppercase tracking-wider">Actions</th>
+                    </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200">
+                    {% for vente in ventes %}
+                    <tr class="hover:bg-gray-50">
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <div class="text-sm font-medium text-gray-900">{{ vente.produit }}</div>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <div class="text-sm font-semibold text-gray-900">{{ vente.montant }} €</div>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <div class="text-sm text-gray-500">{{ vente.date_vente|date:"d/m/Y" }}</div>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <span class="px-2 py-1 text-xs rounded-full
+                                {% if vente.statut == 'gagné' %}bg-green-100 text-green-800
+                                {% elif vente.statut == 'perdu' %}bg-red-100 text-red-800
+                                {% else %}bg-yellow-100 text-yellow-800{% endif %}">
+                                {{ vente.get_statut_display }}
+                            </span>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                            <div class="flex justify-end space-x-2">
+                                <a href="{% url 'edit_vente' vente.pk %}" class="text-yellow-600 hover:text-yellow-900">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a href="{% url 'delete_vente' vente.pk %}" class="text-red-600 hover:text-red-900">
+                                    <i class="fas fa-trash"></i>
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Ventes Stats -->
+        <div class="mt-6 pt-6 border-t grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="text-center">
+                <p class="text-sm text-gray-500">Total Ventes</p>
+                <p class="text-2xl font-bold text-gray-800">{{ ventes.count }}</p>
+            </div>
+            <div class="text-center">
+                <p class="text-sm text-gray-500">Revenu Total</p>
+                <p class="text-2xl font-bold text-green-600">
+                    {% with total=0 %}
+                        {% for vente in ventes %}
+                            {% if vente.statut == 'gagné' %}
+                                {% widthratio vente.montant 1 1 as temp %}
+                            {% endif %}
+                        {% endfor %}
+                    {% endwith %}
+                    {{ ventes|length }} vente{{ ventes|pluralize }}
+                </p>
+            </div>
+            <div class="text-center">
+                <p class="text-sm text-gray-500">En Cours</p>
+                <p class="text-2xl font-bold text-yellow-600">
+                    {% with en_cours=0 %}
+                        {% for vente in ventes %}
+                            {% if vente.statut == 'en cours' %}{{ forloop.counter }}{% endif %}
+                        {% endfor %}
+                    {% endwith %}
+                </p>
+            </div>
+        </div>
+    {% else %}
+        <div class="text-center py-12">
+            <i class="fas fa-shopping-cart text-gray-300 text-6xl mb-4"></i>
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Aucune vente</h3>
+            <p class="text-gray-500 mb-6">Ce contact n'a pas encore de vente enregistrée</p>
+            <a href="{% url 'add_vente' %}?contact={{ contact.pk }}" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-lg shadow-md transition-colors inline-flex items-center">
+                <i class="fas fa-plus mr-2"></i>
+                Ajouter une Vente
+            </a>
+        </div>
+    {% endif %}
+</div>
+{% endblock %}

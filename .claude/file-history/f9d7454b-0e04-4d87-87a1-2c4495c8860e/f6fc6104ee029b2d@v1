@@ -1,0 +1,23 @@
+{% extends 'crm_app/base.html' %}
+
+{% block title %}Contacts - Mon CRM{% endblock %}
+
+{% block content %}
+<h1>Mes Contacts</h1>
+
+{% for contact in contacts %}
+<div class="contact-card">
+<h2><a href="{% url 'contact_detail' contact.pk %}">{{ contact.prenom }} {{ contact.nom }}</a></h2>
+<p><strong>Email:</strong> {{ contact.email|default:"Non renseigné" }}</p>
+<p><strong>Téléphone:</strong> {{ contact.telephone|default:"Non renseigné" }}</p>
+<p><strong>Entreprise:</strong> {{ contact.entreprise|default:"Non renseignée" }}</p>
+<div class="action-links">
+<a href="{% url 'contact_detail' contact.pk %}">Voir détails</a> |
+<a href="{% url 'edit_contact' contact.pk %}">Modifier</a> |
+<a href="{% url 'delete_contact' contact.pk %}">Supprimer</a>
+</div>
+</div>
+{% empty %}
+<p class="empty-message">Aucun contact enregistré.</p>
+{% endfor %}
+{% endblock %}

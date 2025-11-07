@@ -1,0 +1,141 @@
+{% extends 'crm_app/base.html' %}
+
+{% block title %}Liste des Ventes - Levi CRM{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<div class="flex justify-between items-center mb-6">
+    <div>
+        <h1 class="text-3xl font-bold text-gray-800">Ventes</h1>
+        <p class="text-gray-600 mt-1">Gérez toutes vos ventes</p>
+    </div>
+    <a href="{% url 'add_vente' %}" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-lg shadow-md transition-colors flex items-center">
+        <i class="fas fa-plus mr-2"></i>
+        Nouvelle Vente
+    </a>
+</div>
+
+<!-- Ventes Table -->
+<div class="bg-white rounded-lg shadow-md overflow-hidden">
+    {% if ventes %}
+        <div class="overflow-x-auto">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-gradient-to-r from-indigo-600 to-indigo-700">
+                    <tr>
+                        <th class="px-6 py-4 text-left text-xs font-semibold text-white uppercase tracking-wider">
+                            <i class="fas fa-user mr-2"></i>Contact
+                        </th>
+                        <th class="px-6 py-4 text-left text-xs font-semibold text-white uppercase tracking-wider">
+                            <i class="fas fa-box mr-2"></i>Produit
+                        </th>
+                        <th class="px-6 py-4 text-left text-xs font-semibold text-white uppercase tracking-wider">
+                            <i class="fas fa-euro-sign mr-2"></i>Montant
+                        </th>
+                        <th class="px-6 py-4 text-left text-xs font-semibold text-white uppercase tracking-wider">
+                            <i class="fas fa-calendar mr-2"></i>Date
+                        </th>
+                        <th class="px-6 py-4 text-left text-xs font-semibold text-white uppercase tracking-wider">
+                            <i class="fas fa-info-circle mr-2"></i>Statut
+                        </th>
+                        <th class="px-6 py-4 text-right text-xs font-semibold text-white uppercase tracking-wider">
+                            Actions
+                        </th>
+                    </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200">
+                    {% for vente in ventes %}
+                    <tr class="hover:bg-indigo-50 transition-colors">
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <a href="{% url 'contact_detail' vente.contact.pk %}" class="flex items-center text-indigo-600 hover:text-indigo-800">
+                                <div class="flex-shrink-0 h-8 w-8 bg-indigo-100 rounded-full flex items-center justify-center mr-3">
+                                    <span class="text-indigo-600 font-semibold text-sm">{{ vente.contact.prenom.0 }}{{ vente.contact.nom.0 }}</span>
+                                </div>
+                                <div class="text-sm font-medium">{{ vente.contact }}</div>
+                            </a>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <div class="text-sm font-medium text-gray-900">{{ vente.produit }}</div>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <div class="text-sm font-bold text-gray-900">{{ vente.montant }} €</div>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <div class="text-sm text-gray-700">{{ vente.date_vente|date:"d/m/Y" }}</div>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <span class="px-3 py-1 text-xs font-semibold rounded-full
+                                {% if vente.statut == 'gagné' %}bg-green-100 text-green-800
+                                {% elif vente.statut == 'perdu' %}bg-red-100 text-red-800
+                                {% else %}bg-yellow-100 text-yellow-800{% endif %}">
+                                {{ vente.get_statut_display }}
+                            </span>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                            <div class="flex justify-end space-x-2">
+                                <a href="{% url 'edit_vente' vente.pk %}"
+                                   class="bg-yellow-100 text-yellow-600 hover:bg-yellow-200 px-3 py-2 rounded-lg transition-colors"
+                                   title="Modifier">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a href="{% url 'delete_vente' vente.pk %}"
+                                   class="bg-red-100 text-red-600 hover:bg-red-200 px-3 py-2 rounded-lg transition-colors"
+                                   title="Supprimer">
+                                    <i class="fas fa-trash"></i>
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Summary Stats -->
+        <div class="bg-gray-50 px-6 py-4 border-t border-gray-200">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="text-center">
+                    <p class="text-sm text-gray-500">Total Ventes</p>
+                    <p class="text-xl font-bold text-gray-800">{{ ventes.count }}</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-sm text-gray-500">En Cours</p>
+                    <p class="text-xl font-bold text-yellow-600">
+                        {% with en_cours=0 %}
+                            {% for v in ventes %}{% if v.statut == 'en cours' %}{% with en_cours=en_cours|add:1 %}{% endwith %}{% endif %}{% endfor %}
+                        {% endwith %}
+                        {{ ventes|length|add:"-"|add:ventes|length }}
+                    </p>
+                </div>
+                <div class="text-center">
+                    <p class="text-sm text-gray-500">Gagnées</p>
+                    <p class="text-xl font-bold text-green-600">
+                        {% with gagnes=0 %}
+                            {% for v in ventes %}{% if v.statut == 'gagné' %}{% with gagnes=gagnes|add:1 %}{% endwith %}{% endif %}{% endfor %}
+                        {% endwith %}
+                        —
+                    </p>
+                </div>
+                <div class="text-center">
+                    <p class="text-sm text-gray-500">Perdues</p>
+                    <p class="text-xl font-bold text-red-600">
+                        {% with perdues=0 %}
+                            {% for v in ventes %}{% if v.statut == 'perdu' %}{% with perdues=perdues|add:1 %}{% endwith %}{% endif %}{% endfor %}
+                        {% endwith %}
+                        —
+                    </p>
+                </div>
+            </div>
+        </div>
+    {% else %}
+        <div class="text-center py-12">
+            <i class="fas fa-shopping-cart text-gray-300 text-6xl mb-4"></i>
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Aucune vente</h3>
+            <p class="text-gray-500 mb-6">Commencez par enregistrer votre première vente</p>
+            <a href="{% url 'add_vente' %}" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-lg shadow-md transition-colors inline-flex items-center">
+                <i class="fas fa-plus mr-2"></i>
+                Ajouter une Vente
+            </a>
+        </div>
+    {% endif %}
+</div>
+{% endblock %}

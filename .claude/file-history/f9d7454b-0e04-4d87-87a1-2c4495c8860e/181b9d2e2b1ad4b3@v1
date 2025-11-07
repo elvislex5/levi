@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}Mon CRM{% endblock %}</title>
+<link rel="stylesheet" href="{% static 'crm_app/css/style.css' %}">
+</head>
+<body>
+<div class="container">
+<div class="nav-links">
+<a href="{% url 'contact_list' %}">Contacts</a>
+<a href="{% url 'add_contact' %}">Nouveau Contact</a>
+<a href="{% url 'vente_list' %}">Ventes</a>
+<a href="{% url 'add_vente' %}">Nouvelle Vente</a>
+<a href="/admin/">Admin</a>
+</div>
+{% block content %}
+{% endblock %}
+</div>
+</body>
+</html>
